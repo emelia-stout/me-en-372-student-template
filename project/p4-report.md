@@ -105,12 +105,20 @@ as it is, with the margin that supports that>
 
 | Brief sent on | Who: name and role | Meeting date | Members who attended | Recording: file name, or link |
 |---|---|---|---|---|
-| | | | | |
+|12/6/26 |Dr. Colton; Engineering Professor | |Emelia | |
 
 <If the person declined to be recorded, say so in the last column, and under
 the table give each question from the brief with their answer.>
 
-**The brief, as we sent it:** <paste it here>
+**The brief, as we sent it:** 
+
+Hey Dr. Colton,
+As promised, here's my briefing on our Machine Design project. My team is working on a mechanical component analysis project for Machine Design, where we selected the lever/carriage mechanism inside a toaster to evaluate its structural performance. We are analyzing the aluminum lever that transfers the user's downward force to the spring-loaded toaster basket.
+For our analysis, we modeled the component as an Aluminum 6061-T6 part and evaluated two primary failure modes: static yielding and fatigue. Our governing service load case is a downward force of 100 N applied to the end of the lever. Using hand calculations, we found a nominal bending stress of approximately 200.8 MPa and a nominal factor of safety against yielding of 1.29. When accounting for the stress concentration, our estimated local factor of safety decreases to approximately 0.60.
+We also created an ANSYS FEA model to compare our hand calculations. At the 100 N load, our FEA model reports a von Mises stress of approximately 179 MPa at the critical section, compared to our hand-calculated stress of 200.8 MPa. We would appreciate your feedback on our modeling assumptions, loading conditions, and how we should interpret the differences between our hand calculations and FEA results.
+Thank you for taking the time to meet with me!
+Best,
+Emelia Stout
 
 | # | Suggestion | Adopted in P4, or not adopted | Why |
 |---|---|---|---|
